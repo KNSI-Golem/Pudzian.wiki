@@ -1,5 +1,3 @@
-# Jak programować ruch człowieka?
-
 ### Współrzędne vs obroty
 
 Animacja 3D i robotyka korzystają w 99% przypadków z kątów i obrotów do modelowania ruchu, zamiast współrzędnych 3D. Powodów jest 1000. Polecam przyjrzenie się co się dzieje z naszymi stawami jak uniesiemy dłoń do góry. Nie jedziemy nią jak po szynie po jednej osi, tylko 3 stawy obracają się jednocześnie na różne sposoby. Łatwiej mierzyć te kąty, niż odmierzać linijką od ziemii i ścian jaka jest pozycja bezwględna każdego stawu. 
